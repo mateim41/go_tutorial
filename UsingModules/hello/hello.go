@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 
-	"example.com/greetings"
+	"github.com/mateim41/go_tutorial/tree/master/UsingModules/greetings"
 )
 
 func main() {
