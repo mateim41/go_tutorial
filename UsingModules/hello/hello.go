@@ -7,6 +7,6 @@ import (
 )
 
 func main() {
-	message := greetings.Hello("Matei")
+	message := greetings.Hello("Matei Mihailov")
 	fmt.Println(message)
 }
