@@ -1,3 +1,3 @@
-module github.com/mateim41/go_tutorial/tree/master/UsingModules/greetings
+module github.com/mateim41/go_tutorial/UsingModules/greetings
 
 go 1.27.5
